@@ -5,7 +5,6 @@ license: GPL-3.0-or-later
 version: v1.0
 shortDescription: Makes all Marauder ships buyable at select Pirate worlds, also includes Modified ships from vanilla and a few plugins.
 description: Plugin for the game Endless Sky that makes marauder and modified versions of ships available to the player at select locations of human pirate space. For ships that are directly descended from merchant models, like the Cutthroat, Scrapper, and Valkyrie, they are available on planets that sell the merchant model already, or on whatever pirate planets are near the shipyard that produced them.
-  
   This plugin also includes many of the modified ships in a variety of plugins. The modified ships are available at Kraz Cybernetics, because I think it would make sense that such an organization would modify a bunch of existing ships.
 url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/v1.0/Purchaseable-Marauders_EndlessSky-main.1.zip
 iconUrl: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/blob/main/icon.png
