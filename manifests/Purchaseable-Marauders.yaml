@@ -8,7 +8,7 @@ description: Plugin for the game Endless Sky that makes marauder and modified ve
 
   This plugin also includes many of the modified ships in a variety of plugins. The modified ships are available at Kraz Cybernetics, because I think it would make sense that such an organization would modify a bunch of existing ships.
 url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/v1.0/Purchaseable-Marauders_EndlessSky-main.1.zip
-iconUrl: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/blob/main/icon.png
+iconUrl: https://raw.githubusercontent.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/refs/heads/main/icon.png
 autoupdate:
   type: tag
   url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/$version/Purchaseable-Marauders_EndlessSky-main.1.zip
