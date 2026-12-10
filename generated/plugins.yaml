@@ -349,10 +349,11 @@
     The modified ships are available at Kraz Cybernetics, because I think it would
     make sense that such an organization would modify a bunch of existing ships.'
   url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/v1.0/Purchaseable-Marauders_EndlessSky-main.1.zip
-  iconUrl: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/blob/main/icon.png
+  iconUrl: https://raw.githubusercontent.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/refs/tags/v1.0/icon.png
   autoupdate:
     type: tag
     url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/$version/Purchaseable-Marauders_EndlessSky-main.1.zip
+    iconUrl: https://raw.githubusercontent.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/refs/tags/$version/icon.png
 - name: paint.your.ships
   authors: zuckung
   homepage: https://github.com/zuckung/endless-sky-plugins#paintyourships
