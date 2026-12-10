@@ -12,3 +12,4 @@ iconUrl: https://raw.githubusercontent.com/LivingAdblocker/Purchaseable-Marauder
 autoupdate:
   type: tag
   url: https://github.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/releases/download/$version/Purchaseable-Marauders_EndlessSky-main.1.zip
+  iconUrl: https://raw.githubusercontent.com/LivingAdblocker/Purchaseable-Marauders_EndlessSky/refs/tags/$version/icon.png
