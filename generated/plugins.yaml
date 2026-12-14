@@ -1543,7 +1543,7 @@
     url: https://github.com/kaiboyjiang/endless-sky-plugins/releases/download/$version/buyable_wanderer_ships.zip
     iconUrl: https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/$version/myplugins/buyable_wanderer_ships/icon.png
 - name: Wormholes
-  authors: ChemtrailOperator
+  authors: ChemtrailOperator & Living_Adblocker
   homepage: https://github.com/chemtrailoperator/Wormholes_EndlessSky
   license: GPL-3.0-or-later
   version: v2.0
@@ -2018,7 +2018,7 @@
     url: https://github.com/zuckung/endless-sky-plugins/releases/download/$version/boss.loot.zip
     iconUrl: https://raw.githubusercontent.com/zuckung/endless-sky-plugins/$version/myplugins/boss.loot/icon.png
 - name: Endgame Alpha
-  authors: ChemtrailOperator
+  authors: ChemtrailOperator & Living_Adblocker
   homepage: https://github.com/chemtrailoperator/Endgame-Alpha_EndlessSky
   license: GPL-3.0-or-later
   version: v0.8.2

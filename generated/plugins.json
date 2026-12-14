@@ -1539,7 +1539,7 @@
   },
   {
     "name": "Wormholes",
-    "authors": "ChemtrailOperator",
+    "authors": "ChemtrailOperator & Living_Adblocker",
     "homepage": "https://github.com/chemtrailoperator/Wormholes_EndlessSky",
     "license": "GPL-3.0-or-later",
     "version": "v2.0",
@@ -2011,7 +2011,7 @@
   },
   {
     "name": "Endgame Alpha",
-    "authors": "ChemtrailOperator",
+    "authors": "ChemtrailOperator & Living_Adblocker",
     "homepage": "https://github.com/chemtrailoperator/Endgame-Alpha_EndlessSky",
     "license": "GPL-3.0-or-later",
     "version": "v0.8.2",
