@@ -1,0 +1,17 @@
+name: Isotope Mining
+authors: jmelesky
+homepage: https://codeberg.org/jmelesky/es-isotope-mining
+license: CC-BY-SA-4.0
+version: v0.1
+shortDescription: Expands on vanilla asteroids a bit. Adds some variations in size
+  and makeup, as well as various isotopes.
+description: Designed to be an unobtrusive addition to the vanilla experience. No
+  lengthy mission chains or new ship outfits (though there are new mineral "outfits").
+  New jobs are available for specialized mining needs, and one short mission unlocks
+  one additional specialized job.
+url: https://codeberg.org/jmelesky/es-isotope-mining/archive/v0.1.zip
+iconUrl: https://codeberg.org/jmelesky/es-isotope-mining/raw/tag/v0.1/icon.png
+autoupdate:
+  type: tag
+  url: https://codeberg.org/jmelesky/es-isotope-mining/archive/$version.zip
+  iconUrl: https://codeberg.org/jmelesky/es-isotope-mining/raw/tag/$version/icon.png
