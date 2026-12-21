@@ -1,0 +1,27 @@
+name: Fake ID
+
+authors: Austin Forbes
+
+homepage: https://github.com/Kungpow227/endless-sky-fake-id
+
+license: GPL-3.0-or-later
+
+version: v1.0.7-beta
+
+shortDescription: Buy a new name, inherit a dead person's life, or disappear - forged identities and their consequences. 878 missions.
+
+description: >-
+  An identity-forgery plugin for Endless Sky 0.11.4. Buy a new name,
+  inherit a dead person's life, cover a stolen military hull, work
+  your way up a crime family, go undercover for the Navy, found your
+  own government, seize worlds, or build a business empire on forged
+  paper. 878 missions, two alternative starts, two new governments.
+  Identities carry their own reputation, debts, assets, licenses,
+  customs scrutiny, and work - and burning a name means living with
+  what the next one brings.
+
+url: https://github.com/Kungpow227/endless-sky-fake-id/releases/download/v1.0.7-beta/fake-id-v1.0.7-beta.zip
+
+autoupdate:
+  type: tag
+  url: https://github.com/Kungpow227/endless-sky-fake-id/releases/download/$version/fake-id-$version.zip
