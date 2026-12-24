@@ -1,0 +1,9 @@
+name: Endless Cargo
+authors: YellowApple
+homepage: https://fsl.yellowapple.us/endless-sky/dir?ci=endless-cargo
+license: GPL-3.0-or-later
+version: v0.2.0
+shortDescription: Intermodal shipping containers for Endless Sky
+description: Adds shipping containers, container ships, and missions involving using
+  the latter to deliver the former to places all over the galaxy.
+url: https://fsl.yellowapple.us/endless-sky/zip/endless-cargo-v0.2.0/endless-cargo.zip
